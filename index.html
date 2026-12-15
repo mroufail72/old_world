@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Required for proper mobile scaling -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .fullscreen-container {
+      width: 100%;
+      height: auto; /* Default behavior (e.g., portrait) */
+    }
+
+    /* Applies ONLY when width is greater than height */
+    @media (orientation: landscape) {
+      .fullscreen-container {
+        width: 100vw;  /* 100% of viewport width */
+        height: 100vh; /* 100% of viewport height (or use 100dvh for mobile browsers) */
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="fullscreen-container">
+  <h1>Is America the Old World?  Worldwide Precious Metals Distribution</h1>
+
+    <iframe title="America_OldWorld_PMetals_MOBILE" width="100%" height="100%" src="https://app.powerbi.com/view?r=eyJrIjoiYTI3Y2NjZjktMTRmOC00NWZjLWFlNTMtMWIzNTQ3NzI1NGU5IiwidCI6IjZjYTQ1YWYxLTViMTMtNDNlNi05OWI2LTJlZDRjYTcyNzRiNSJ9" frameborder="0" allowFullScreen="true"></iframe>
+    <!-- Your content here -->
+  </div>
+</body>
+</html>
